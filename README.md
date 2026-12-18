@@ -1,46 +1,141 @@
-<h1 align="center">Hi 👋, I'm Asaduzzaman (Masrur)</h1>
-<h3 align="center">Aspiring Data Analyst with an MSc in Applied Artificial Intelligence, Microsoft PL-300 certified, and hands-on project experience using Power BI, SQL, Excel, and Python.</h3>
+# Hi, I'm Asaduzzaman 👋
 
-- 🔭 I’m currently working on [HR Analyst](https://www.linkedin.com/posts/asaduzzaman-dataanalyst_just-completed-hr-analytics-dashboard-in-activity-7349365072596508673--37y?utm_source=share&utm_medium=member_desktop&rcm=ACoAACq_lNEBg8jly4Dlfpfd1H3ZoiKBDoyXYtY)
+### Junior Data Scientist | Machine Learning | Artificial Intelligence | Python
 
-- 👨‍💻 All of my projects are available at https://github.com/AsaduzzamanMasrur?tab=repositories
+I'm an MSc Applied Artificial Intelligence graduate with a background in Computer Science and Engineering, passionate about using data science, machine learning and artificial intelligence to solve real-world problems.
 
-- 💬 Ask me about **Python, SQL, POWER BI**
+I enjoy working with data, developing machine learning models, exploring NLP techniques and transforming complex datasets into meaningful insights.
 
-- 📫 How to reach me **azmn.uk@gmail.com**
+- 🎓 MSc Applied Artificial Intelligence
+- 📍 Based in London, United Kingdom
+- 🧠 Interested in Data Science, Machine Learning, NLP and Deep Learning
+- 💻 Experienced in Python, SQL, Power BI and data visualisation
+- 🌱 Continuously developing my skills in machine learning and AI
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/asaduzzaman-dataanalyst/](https://www.linkedin.com/in/asaduzzaman-dataanalyst/)
+---
 
- 
-EDUCATION
+## 🛠️ Technical Skills
 
-🎓 MSc in Applied Artificial Intelligence — London South Bank University- January 2023 – June 2024 
-Applied Artificial Intelligence
+**Programming & Data Analysis**
+- Python
+- SQL
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 
-•	Statistical analysis and modelling – developed my understanding of statistical data analysis and build models for concerning problems
+**Machine Learning & Deep Learning**
+- Scikit-learn
+- Artificial Neural Networks
+- LSTM / BiLSTM
+- Convolutional Neural Networks (CNN)
+- Autoencoders
+- Natural Language Processing (NLP)
+- Word2Vec
+- TF-IDF
+- Feature Engineering
 
-•	Machine Learning – designed and developed AI algorithms and trained machine learning models using collected data to optimise model performance
+**Data Visualisation & Business Intelligence**
+- Power BI
+- Tableau
+- Excel
+- Power Query
+- DAX
 
-•	Data mining and analysis – This module taught data mining techniques like sequence analysis, classification, clustering, and forecasting, also industry software (Tableau) to analyse structured and unstructured big data from different sources for dashboard.
+**Tools & Platforms**
+- Git & GitHub
+- Jupyter Notebook
+- Microsoft Azure
 
-•	Data Management – Gained proficiency in SQL for data cleaning, database creation, and data warehousing using star schema
+---
 
+## 🚀 Featured Projects
 
-🎓 BSc in Computer Science & Engineering — Leading University
+### 1. Bengali Cyberbullying Text Classification
 
-🎓 Postgraduate Diploma (PGD) in IT — Shahjalal University of Science and Technology
+**Technologies:** Python, TensorFlow, Keras, NLP, BiLSTM, Word2Vec, Scikit-learn
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/asadux xaman" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="asadux xaman" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/asaduzzaman." target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="asaduzzaman." height="30" width="40" /></a>
-<a href="https://kaggle.com/asaduzzaman masrur" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="asaduzzaman masrur" height="30" width="40" /></a>
-<a href="https://fb.com/asaduzzaman masrur" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="asaduzzaman masrur" height="30" width="40" /></a>
-<a href="https://instagram.com/asaduzzaman_masrur" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="asaduzzaman_masrur" height="30" width="40" /></a>
-</p>
+Developed a deep learning-based NLP model to classify Bengali online comments into five categories:
 
+- Neutral
+- Political
+- Threat
+- Sexual
+- Troll
 
+**Key highlights:**
+- Developed a text classification pipeline using Bengali text preprocessing and tokenisation.
+- Implemented Word2Vec word embeddings.
+- Built a Bidirectional LSTM model with class weighting.
+- Compared the deep learning model against a TF-IDF and SVM baseline.
+- Achieved 64.05% test accuracy and a 64.49% weighted F1-score with BiLSTM.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=asaduzzamanmasrur&show_icons=true&locale=en&layout=compact" alt="asaduzzamanmasrur" /></p>
+### 2. Flood Image Reconstruction Using Convolutional Autoencoder
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=asaduzzamanmasrur&show_icons=true&locale=en" alt="asaduzzamanmasrur" /></p>
+**Technologies:** Python, TensorFlow, Keras, CNN, OpenCV, NumPy
+
+Developed a convolutional autoencoder to reconstruct disaster-related images, using flood and non-flood image categories.
+
+**Key highlights:**
+- Prepared an image dataset containing flood and non-flood categories.
+- Implemented an encoder-decoder architecture using convolutional and upsampling layers.
+- Applied image augmentation techniques during training.
+- Explored convolutional feature maps and image reconstruction errors.
+- Evaluated the model on 200 test images, achieving a reconstruction loss of 0.0245.
+
+### 3. HR Analytics Dashboard
+
+**Technologies:** Power BI, DAX, Power Query, Data Modelling
+
+Developed an interactive HR analytics dashboard to analyse workforce performance and employee attrition.
+
+**Key highlights:**
+- Automated reporting processes, reducing manual workload by 65%.
+- Improved recruitment and attrition KPI visibility by 40%.
+- Reduced reporting analysis time from 6 hours to 2 hours.
+- Developed interactive dashboards and DAX measures to support management decisions.
+
+---
+
+## 💼 Professional Experience
+
+**Data Analyst Intern | Victoria Solutions, London**
+- Developed automated HR analytics dashboards.
+- Worked with Power BI, DAX and Power Query.
+- Performed data cleaning, validation and analysis.
+- Translated business requirements into analytical solutions.
+
+**IT Support Engineer | Staff Asia, Bangladesh**
+- Analysed support ticket data using SQL.
+- Identified recurring technical issues and supported operational improvements.
+
+---
+
+## 🎓 Education
+
+**MSc Applied Artificial Intelligence**  
+London South Bank University | 2023–2024
+
+**BSc Computer Science & Engineering**  
+Leading University, Bangladesh | 2015–2019
+
+---
+
+## 📜 Certifications
+
+- Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+- Microsoft Azure Fundamentals (AZ-900)
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with data professionals, researchers and people working in artificial intelligence and machine learning.
+
+- **GitHub:** https://github.com/AsaduzzamanMasrur
+- **LinkedIn:** https://www.linkedin.com/in/asaduzzaman-dataanalyst/
+- **Email:** Azmn.uk@gmail.com
+
+---
+
+⭐ Thank you for visiting my profile!
